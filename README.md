@@ -35,9 +35,9 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="775" height="676" alt="Screenshot 2026-12-03 201555" src="https://github.com/user-attachments/assets/915f7fda-12e6-42a6-92ff-e2ea358e31b1" />
-<img width="1080" height="725" alt="Screenshot 2026-12-03 201801" src="https://github.com/user-attachments/assets/f9a80088-6d43-40d8-89b4-6cc94c0fc65f" />
-<img width="1237" height="872" alt="Screenshot 2026-12-03 202214" src="https://github.com/user-attachments/assets/0ee90e9b-a40c-401e-9f13-e6d4957a9a7f" />
+ <img width="300" height="200" alt="Screenshot 2026-12-03 201555" src="https://github.com/user-attachments/assets/915f7fda-12e6-42a6-92ff-e2ea358e31b1" />
+<img width="300" height="200" alt="Screenshot 2026-12-03 201801" src="https://github.com/user-attachments/assets/f9a80088-6d43-40d8-89b4-6cc94c0fc65f" />
+<img width="300" height="200" alt="Screenshot 2026-12-03 202214" src="https://github.com/user-attachments/assets/0ee90e9b-a40c-401e-9f13-e6d4957a9a7f" />
 
  
  ## RESULT
